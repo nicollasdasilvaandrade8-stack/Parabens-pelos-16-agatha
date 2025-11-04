@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parabéns, Ágatha! 🎉</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Nunito:wght@700&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      background-attachment: fixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px 60px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 30px rgba(255, 150, 200, 0.4);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    h1 {
+      font-family: 'Nunito', sans-serif;
+      font-size: 3em;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px #ffb6c1;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      color: #ffb6c1;
+      animation: pulse 1.5s infinite;
+      font-size: 2em;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .anime-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('https://i.ibb.co/g3DPg7R/anime-sky.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.25;
+      z-index: -1;
+    }
+  </style>
+</head>
+<body>
+  <div class="anime-bg"></div>
+  <div class="container">
+    <h1>🎂 Parabéns, Ágatha! 🎉</h1>
+    <p>
+      Hoje é um dia especial, e você merece todo o carinho do mundo! 💕<br>
+      Que sua jornada seja cheia de alegria, sonhos realizados e muitas aventuras — dignas de um verdadeiro anime! 🌸✨<br><br>
+      Continue sendo essa pessoa incrível que ilumina tudo ao redor!
+    </p>
+    <div class="heart">💖</div>
+  </div>
+</body>
+</html>
